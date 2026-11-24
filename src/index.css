@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  /* Swiss Minimalist Monochrome Palette */
+  --color-canvas: #F4F4F5;
+  --color-panel: #FFFFFF;
+  --color-input: #FAFAFA;
+  --color-border: #E4E4E7;
+  --color-text-primary: #09090B;
+  --color-text-muted: #71717A;
+  --color-accent: #000000;
+  --color-accent-inverse: #FFFFFF;
+
+  /* Typography */
+  --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing & Sizing */
+  --sidebar-left: 260px;
+  --sidebar-right: 300px;
+  --topbar-height: 48px;
+  --admin-nav-width: 220px;
+}
+
+/* Base reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--color-text-primary);
+  background-color: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Swiss UI Label style */
+.label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+/* Mono values */
+.mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
